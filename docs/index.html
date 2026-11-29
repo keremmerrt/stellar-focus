@@ -72,32 +72,31 @@
 <body>
 
   <h1>Privacy Policy</h1>
-  <p class="last-updated">Stellar Focus by Kerch Labs &middot; Last updated: November 28, 2026 (version 0.3.0)</p>
+  <p class="last-updated">Stellar Focus by Kerch Labs &middot; Last updated: 28 Nov 2026 (v0.3.0)</p>
 
   <div class="highlight-box">
     <p>
-      Stellar Focus keeps your sessions and your galaxy on your phone. Because the app needs an
-      account, it also keeps a backup of that data in your account, so you can restore it on a new
-      phone. If you add friends, they can see your username, your galaxy and how many minutes you
-      focused this week, and nothing else. Everything else you can share, such as appearing on the
-      global board, starts switched off. We do not sell your data, and the app has no ads, analytics
-      or tracking.
+      With Stellar Focus, you can keep your sessions and your galaxy with you on your phone. Because of
+      the account requirement, your data is also backed up in your account, so you can recover it on a
+      new phone. If you have friends, they can see your username, your galaxy and focus minutes for this
+      week - and that's it. Everything else you can share (e.g. appear on the global board) is disabled
+      by default. No data is sold, no ads, analytics or tracking.
     </p>
   </div>
 
   <h2>1. Who we are</h2>
   <p>
-    Stellar Focus is an Android app made by Kerem Mert, who publishes it on Google Play as Kerch Labs.
-    In this policy, "we" means Kerch Labs. Questions about your data go to
+    Stellar Focus is an Android app created by Kerem Mert, published on Google Play under the name
+    Kerch Labs. In this policy we are Kerch Labs. For questions about your data, contact
     <a href="mailto:stellarfocus.support@gmail.com">stellarfocus.support@gmail.com</a>.
   </p>
 
   <h2>2. Data stored on your phone</h2>
   <p>The app keeps the following in a database on your phone:</p>
   <ul>
-    <li>Focus sessions: planned and actual length, start and end time, and whether you finished them</li>
-    <li>The objects in your galaxy: type, color, position, when you earned them and any name you give them</li>
-    <li>Your Stardust balance and the history of how you earned and spent it</li>
+    <li>Focus sessions: planned and actual length, start and end time, whether you completed it or not.</li>
+    <li>Your galaxy objects: type, color, position, when you got them and (optional) name you gave them.</li>
+    <li>Your Stardust: balance and history of how you got and spent it.</li>
     <li>Missions, achievements and your streak</li>
     <li>App settings, and whether you have finished the introduction screens</li>
     <li>Which mailbox letters you have opened</li>
@@ -105,59 +104,59 @@
 
   <h2>3. Your account</h2>
   <p>
-    You need an account to use Stellar Focus. Accounts are stored by Supabase, the service we use for
-    sign-in and for our database. Your account contains:
+    Stellar Focus requires you to have an account. We use Supabase as our service for sign-in and
+    database. Your account has:
   </p>
   <ul>
     <li>Your email address and username</li>
-    <li>Your password, if you sign up with email. Supabase stores only a hashed version of it.</li>
-    <li>If you sign in with Google: the name, profile picture link and account ID that Google shares at sign-in</li>
-    <li>When you last changed your username. A change costs 100 Stardust and is possible once every 24 hours, so nobody can switch names back and forth to pass as someone else.</li>
-    <li>Whether your account was created before August 4, 2026. We work this out from the date you signed up, and use it only to give early accounts the Founder's World planet and the mailbox letters meant for them.</li>
+    <li>Password (if you signed up with email) - Supabase only keeps a hashed version of it.</li>
+    <li>If you signed in with Google: name, profile picture link, account ID (provided by Google on sign-in)</li>
+    <li>When you last changed your username. This costs 100 Stardust and you can only change it once every 24 hours (so people can't just change names back and forth to impersonate someone else).</li>
+    <li>Whether your account was created before 4 Aug 2026. This is determined based on the date you signed up and is only used to give early accounts the Founder's World planet and mailbox letters for them.</li>
   </ul>
   <p>
-    We use the information Google shares only to create and run your Stellar Focus account. We do not
-    share it with anyone or use it for advertising.
+    The only reason we use the data we get from Google is to create and operate your Stellar Focus
+    account. We don't share it with anyone, nor do we use it for advertising.
   </p>
   <p>
-    When you create an account, the app asks for your date of birth to check that you are at least 13.
-    The check happens on your phone. The date is not stored, and it is not sent to us.
+    When creating an account, the app asks for your date of birth to make sure you're at least 13. This
+    is done on your phone. The date is not stored, nor is it sent to us.
   </p>
 
   <h2>4. Cloud backup and session checks</h2>
-  <p>While you are signed in, the app copies this data to your account:</p>
+  <p>When you're logged in, the app copies this data to your account:</p>
   <ul>
-    <li>Your focus sessions: planned and actual length, start and end time, status, the Stardust earned and your streak at the time</li>
-    <li>The objects in your galaxy: type, color, position, when you earned them, the focus minutes behind them and any name you give them</li>
+    <li>Your focus sessions: planned and actual length, start and end time, status, Stardust earned and your streak at the time.</li>
+    <li>Your galaxy objects: type, color, position, when you got them, focus minutes behind them and (optional) name you gave them.</li>
     <li>Your Stardust history: the amount, reason and time of each entry</li>
   </ul>
-  <p>The backup lets you get your galaxy back when you sign in on a new phone.</p>
+  <p>This backup is used so you can recover your galaxy when you log in on a new phone.</p>
   <p>
-    When a session starts, the app sends its planned length and start time to our server. When it
-    ends, the app asks the server to confirm it. We use these checks only to stop rewards for sessions
-    that did not happen. If the server cannot be reached, you keep your reward.
+    When a session starts, the app sends the planned length and start time to our server. When the
+    session ends, the app asks the server to confirm it. These checks are only used to prevent rewards
+    for sessions that didn't happen. If the server is unreachable, you still get your reward.
   </p>
   <p>
-    If a session ends while your phone is offline, the app sends the same data the next time it is
-    opened with a connection.
+    If a session ends while your phone is offline, the app sends the same data the next time you open
+    the app with a connection.
   </p>
 
   <h2 id="friends">5. Friends</h2>
   <p>
-    Friends are optional. Nothing in this section applies to you until you share your friend code or
-    enter someone else's.
+    Friends are optional. Everything in this section doesn't apply to you unless you share your friend
+    code or enter someone else's.
   </p>
   <p>
-    Your account gets a friend code the first time you open the Friends screen. Nobody can search for
-    you by username or email. Someone can send you a friend request only if they have your code, and
-    you become friends only after one of you accepts.
+    When you first open the Friends screen, your account gets a friend code. Nobody can search you by
+    username or email. Someone can only send you a friend request if they have your code. You only
+    become friends when one of you accepts.
   </p>
   <p>Once you are friends with someone, they can see:</p>
   <ul>
     <li>Your username</li>
-    <li>Your galaxy: the type and color of each object, the day you earned it and the focus minutes behind it. This includes the dead stars left by sessions you ended early. Friends see the day only, never the time of day.</li>
-    <li>On the weekly leaderboard: how many minutes you focused since Monday (00:00 UTC) and in how many sessions. Only sessions our server could confirm are counted.</li>
-    <li>Only if you turn on "Show friends when I am focusing": a "focusing now" note next to your name while a session of yours is running.</li>
+    <li>Your galaxy: type and color of each object, day you got it, focus minutes behind it. This includes dead stars from sessions you aborted early. Friends only see the day, never the time of day.</li>
+    <li>Weekly leaderboard: focus minutes since Monday (00:00 UTC) and in how many sessions. Only sessions that our server was able to confirm are counted.</li>
+    <li>Only if you enable "Show friends when I am focusing": "focusing now" note next to your name while a session of yours is running.</li>
   </ul>
   <p>Your friends cannot see:</p>
   <ul>
@@ -166,49 +165,50 @@
     <li>Your Stardust balance or its history</li>
   </ul>
   <p>
-    A person who has sent you a request that you have not answered sees only that the request is
-    open. They see your username once you accept. When you send a request, the person who receives
-    it sees your username.
+    If someone sent you a request and you didn't answer yet, they can only see that the request is
+    open. Once you accept, they can see your username. If you send a request, the person receiving it
+    sees your username.
   </p>
   <p>
-    We store your friend code, and for each friendship or open request the two accounts, who asked,
-    whether it was accepted, and when. You can remove a friend or withdraw a request at any time in the
-    Friends screen. The other person then loses access to your galaxy straight away.
+    We store your friend code and for each friendship/open request: the two accounts, who sent the
+    request, whether it was accepted, when. You can remove a friend or withdraw a request anytime in the
+    Friends screen. The other person loses access to your galaxy immediately.
   </p>
   <p>
-    You can also block someone. Blocking ends any friendship or open request between you, and their
-    later requests no longer reach you. They are not told. We store who blocked whom and when, until
-    you unblock them.
+    You can also block someone. Blocking someone removes any friendship/open request between you and
+    their further requests no longer reach you. They're not notified. We store who blocked whom and
+    when, until you unblock them.
   </p>
   <p>
-    To stop friend codes from being guessed, we record the time of each friend request you send,
-    including requests with a wrong code, and allow 20 in 24 hours. Nobody can see these records. Records
-    older than two days are deleted the next time you send a request, and all of them when you delete
-    your account.
+    To prevent friend code guessing, we keep track of when you send each friend request (even if the
+    code is wrong). We allow 20 in 24 hours. Nobody can see these logs. We delete any older than 2 days
+    the next time you send a request. All of them are deleted when you delete your account.
   </p>
 
   <h2 id="sharing">6. The global board and your sharing choices</h2>
   <p>
-    When you set up the app, it asks what you want to share. Every choice starts switched off, and you
-    can change them at any time under Me &rarr; Privacy &amp; sharing. We store your choices and when you
-    answered, so the app does not ask again on another phone.
+    When setting up the app, you can choose what to share. Everything is disabled by default. You can
+    change it anytime in Me &rarr; Privacy &amp; sharing. We store your choices and when you answered.
+    This way, the app doesn't ask you again on another phone.
   </p>
   <ul>
     <li>
-      <strong>Appear on the global board.</strong> Everyone signed in to Stellar Focus can see the
-      weekly board: your username and how many minutes you focused since Monday (00:00 UTC). The same
-      counting rules as the friends leaderboard apply. The board also names last week's best.
+      <strong>Appear on the global board.</strong> Anyone logged into Stellar Focus can see the weekly
+      board: your username and focus minutes since Monday (00:00 UTC). Same counting rules as the
+      friends leaderboard. Also lists last week's best.
     </li>
     <li>
-      <strong>Hide my name there.</strong> You appear on the board as "Explorer" instead of your username.
+      <strong>Hide my name on the global board.</strong> Instead of your username, you appear on the
+      board as "Explorer".
     </li>
     <li>
-      <strong>Let people on the board visit my galaxy.</strong> People who see you on the board can open
-      your galaxy and see the same things a friend sees there (section 5), and nothing else.
+      <strong>Let people on the global board visit my galaxy.</strong> Anyone who sees you on the global
+      board can open your galaxy and see the same things a friend can see there (see section 5). And
+      that's it.
     </li>
     <li>
-      <strong>Show friends when I am focusing.</strong> Accepted friends see a "focusing now" note while a
-      session of yours is running. People who are not your friends never see it.
+      <strong>Show friends when I'm focusing.</strong> Accepted friends see a "focusing now" note while
+      a session of yours is running. People who are not your friends never see it.
     </li>
   </ul>
   <p>
@@ -217,25 +217,25 @@
   <div class="sub-section" id="reports">
     <strong>Reporting and blocking</strong>
     <p>
-      Usernames must follow our <a href="community.html">community rules</a>. If a name breaks them,
-      you can report it on the global board, in the Friends screen or in a visited galaxy. We store who
-      sent the report, whom it is about, the name you saw, the reason you picked, where you saw it and
-      when. The person is not told who reported them. Only we can read reports. We read each one and
-      may reset the name, take the person off the global board, or delete the account. You can send 20
-      reports in 24 hours.
+      Usernames must comply with our <a href="community.html">community rules</a>. If a username
+      doesn't, you can report it on the global board, the Friends screen or in a visited galaxy. We
+      store who sent the report, who it's about, the name you saw, the reason you picked, where you saw
+      it, when. The person isn't notified about who reported them. Only we can read reports. We read
+      each one and might reset the name, remove the person from the global board or delete the account.
+      You can send 20 reports in 24 hours.
     </p>
     <p>
       You can also block someone you see on the global board. They disappear from your boards and their
-      friend requests no longer reach you, as with blocks in section 5. If they appeared as "Explorer",
-      they stay "Explorer" in your list of blocked people.
+      friend requests no longer reach you (same as blocks in section 5). If they appeared as "Explorer",
+      they stay "Explorer" in your blocked list.
     </p>
   </div>
 
   <h2>7. Mailbox</h2>
   <p>
-    The mailbox shows letters from us, for example news about the app or a gift for early accounts.
-    Letters come with the app or from our server. Only we can write them. Which letters you have opened
-    is stored on your phone, and the app does not tell us whether you read them.
+    The letters we send to the mailbox are either sent along with the app or sent from our servers.
+    Only we can send letters to the mailbox. The app records which letters you have read on your phone
+    but does not inform us whether you have read them or not.
   </p>
 
   <h2>8. What we do not collect</h2>
@@ -244,30 +244,30 @@
     <li>Your contacts, photos or files</li>
     <li>Which apps are installed on your phone</li>
     <li>Your advertising ID or other device identifiers</li>
-    <li>Analytics, advertising or crash-reporting data. The app contains no analytics, advertising, tracking or crash-reporting tools.</li>
+    <li>No analytics, advertising, tracking or crash-reporting tools have been implemented in the app.</li>
   </ul>
   <p>
-    The current version does not block other apps. If we add app blocking, we will update this policy
-    before that version is released.
+    The current version of the app does not block other apps. This policy will be updated before app
+    blocking is added to a version of the app.
   </p>
   <p>
-    When you share your galaxy, the app makes a picture of it on your phone and hands it to the app you
-    pick in Android's share menu. The picture contains no username, email or balance, and it is not
-    sent to us.
+    When you share your galaxy, the app will take a picture of your galaxy on your phone and then hand
+    it over to the app that you chose in Android's share menu. The picture does not contain any
+    username, email or balance and is not sent to us.
   </p>
 
   <h2>9. Services we use</h2>
   <ul>
     <li>Supabase stores your account and backup on servers in Stockholm, Sweden, and processes this data on our behalf.</li>
-    <li>Account emails, such as sign-up confirmation and password reset links, are sent through Gmail from our support address. Google processes your email address and the message to deliver them.</li>
-    <li>Google handles the sign-in step if you choose Sign in with Google. Google's own privacy policy applies to that step.</li>
+    <li>Account emails (such as sign-up confirmation and password reset links) are sent via Gmail from the support address of Stellar Focus. Google processes the user's email address and the content of the message in order to deliver it to the user.</li>
+    <li>Google processes the sign-in step if you choose Sign in with Google. Google's own privacy policy applies to that step.</li>
     <li>Google Play distributes the app. Google Play and Android may collect diagnostic data under their own settings and policies.</li>
-    <li>If the app asks you to rate it, the rating window belongs to Google Play. Your rating and review go to Google, and the app does not learn whether you rated it or what you wrote.</li>
-    <li>GitHub Pages hosts this policy and the account pages linked from it. GitHub may log your IP address when you open them.</li>
+    <li>The rating window of Google Play for the app asks you to rate the app. Your rating and review go to Google. The app doesn't learn whether you rated the app or not and what you wrote.</li>
+    <li>The policy and the account pages of the app are hosted on GitHub Pages. GitHub may log the IP address of the user when he or she accesses these pages.</li>
   </ul>
   <p>
-    Apart from what your friends can see (section 5) and what you choose to show on the global board
-    (section 6), we do not share your data with anyone else, and we do not sell it.
+    Apart from the data that your friends can see (section 5) and the data that you show on the global
+    board (section 6), your data is not shared with anyone, nor is it sold to third parties.
   </p>
 
   <h2>10. Why we use your data</h2>
@@ -289,49 +289,52 @@
     <li>A block stays until you unblock the person or one of you deletes their account.</li>
     <li>Records of friend requests you sent are deleted as described in section 5, at the latest when you delete your account.</li>
     <li>Your sharing choices stay until you change them or delete your account.</li>
-    <li>A report stays until six months after we have dealt with it. It is then deleted the next time any report is sent or reviewed. Reports you sent and reports about you are deleted when you delete your account.</li>
-    <li>If you email us, we keep the email only as long as we need it to answer you.</li>
+    <li>Reports that you sent and reports about you are deleted when you delete your account. Otherwise a report is kept for 6 months after we have dealt with it, and is then deleted the next time any report is sent or reviewed.</li>
+    <li>We only keep emails sent to us as long as we need them to answer your email.</li>
   </ul>
 
   <h2 id="delete">12. Deleting your data</h2>
   <p>
-    To delete the data on your phone, use Me &rarr; Reset all data in the app, clear the app's
-    storage in Android settings, or uninstall the app. This does not delete your cloud backup.
+    To delete the data on your phone, use Me &rarr; Reset all data in the app, clear the app's storage
+    in Android settings, or uninstall the app. This does not delete your cloud backup.
   </p>
   <p>
     To delete your account and everything stored with it, including friendships, blocks, reports and
-    your sharing choices, use Me &rarr; Request account deletion in the app, follow the steps on the <a href="account_deletion.html">account deletion page</a>, or email
-    us. We complete deletion requests within 30 days.
+    your sharing choices, use Me &rarr; Request account deletion in the app, follow the steps on the
+    <a href="account_deletion.html">account deletion page</a>, or email us. We complete deletion
+    requests within 30 days.
   </p>
 
   <h2>13. Children</h2>
   <p>
-    Stellar Focus is not meant for children under 13, and the app does not let them create an account.
-    If you think a child under 13 has given us personal data, email us and we will delete it.
+    Stellar Focus is not designed for children under 13 years of age. Therefore children under 13
+    cannot create an account on Stellar Focus. If you suspect that a child under 13 years of age has
+    provided us with personal data, please send us an email to have this data deleted.
   </p>
 
   <h2>14. Security</h2>
   <p>
-    Data travels between the app and Supabase over an encrypted connection. Database rules let each
-    account read and write only its own data. There are two exceptions. An accepted friend can read
-    the items listed in section 5, and people who are signed in can read what you chose to show on the
-    global board (section 6). Both happen only through server functions that check the friendship or
-    your choice first and return nothing else. Reports can be sent from the app but read only by us. Data on your phone is protected by Android's app sandbox and device encryption,
-    and the app does not add its own encryption on top. The app's data is left out of Android's
-    automatic device backups.
+    All data is sent between the app and Supabase over an encrypted connection. Each account can only
+    read and write its own data. There are two exceptions: people who have been accepted as friends can
+    read the items listed in section 5, and people who are signed in can read what you chose to show on
+    the global board (section 6). These are both processed via server functions that check the
+    friendship or the choice first and return nothing else. Reports can be sent from the app but are
+    read only by us. The data on your phone is protected by Android's app sandbox and by device
+    encryption. The app does not add any encryption on top of this. The app's data is not backed up
+    automatically as part of Android's automatic device backups.
   </p>
 
   <h2>15. Your rights</h2>
   <p>
-    If you live in the EU or the UK, you can ask us for a copy of your data, ask us to correct or delete
-    it, ask us to restrict or stop using it, and ask for it in a portable format. You can also complain to
-    a data protection authority. To use any of these rights, email us. We answer within 30 days.
+    You can ask us for a copy of your data, ask us to correct or delete it, ask us to restrict or stop
+    using it, and ask for it in a portable format. You can also file a complaint with a data protection
+    authority. Send an email to us to exercise any of these rights. We will respond within 30 days.
   </p>
 
   <h2>16. Changes to this policy</h2>
   <p>
-    When this policy changes, we update the date at the top of this page. If a change affects what data
-    leaves your phone, we will tell you in the app before it takes effect.
+    When this policy changes, the date at the top of this page will be updated. If the change affects
+    what data leaves your phone, we will inform you of this in the app before the change takes effect.
   </p>
 
   <h2>17. Contact</h2>
